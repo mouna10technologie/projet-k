@@ -1,0 +1,13 @@
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background-image: url("https://files.123freevectors.com/wp-content/original/107964-blue-wave.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 20px;
+  border-radius: 20px;
+  box-shadow: 20px 30px 20px rgba(0, 0, 0, 0.5);
+}
